@@ -181,7 +181,7 @@ vs-code>=1.60 (optional)
 
 #### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/customer-churn-prediction.git
+git clone https://github.com/sumith1309/customer-churn-prediction.git
 cd customer-churn-prediction
 ```
 
@@ -581,7 +581,7 @@ graph LR
 
 ## 🎉 Quick Start Summary
 
-1. **Clone**: `git clone https://github.com/yourusername/customer-churn-prediction.git`
+1. **Clone**: `git clone https://github.com/sumith1309/customer-churn-prediction.git`
 2. **Install**: `pip install -r requirements.txt`
 3. **Run**: `python app.py`
 4. **Open**: Navigate to `http://localhost:5000`
@@ -598,10 +598,10 @@ graph LR
 
 <div align="center">
 
-[![GitHub stars](https://img.shields.io/github/stars/yourusername/customer-churn-prediction?style=social)](https://github.com/yourusername/customer-churn-prediction/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/yourusername/customer-churn-prediction?style=social)](https://github.com/yourusername/customer-churn-prediction/network)
-[![GitHub issues](https://img.shields.io/github/issues/yourusername/customer-churn-prediction)](https://github.com/yourusername/customer-churn-prediction/issues)
-[![GitHub license](https://img.shields.io/github/license/yourusername/customer-churn-prediction)](https://github.com/yourusername/customer-churn-prediction/blob/main/LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/sumith1309/customer-churn-prediction?style=social)](https://github.com/sumith1309/customer-churn-prediction/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/sumith1309/customer-churn-prediction?style=social)](https://github.com/sumith1309/customer-churn-prediction/network)
+[![GitHub issues](https://img.shields.io/github/issues/sumith1309/customer-churn-prediction)](https://github.com/sumith1309/customer-churn-prediction/issues)
+[![GitHub license](https://img.shields.io/github/license/sumith1309/customer-churn-prediction)](https://github.com/sumith1309/customer-churn-prediction/blob/main/LICENSE)
 [![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![Flask](https://img.shields.io/badge/flask-2.0+-green.svg)](https://flask.palletsprojects.com/)
 
